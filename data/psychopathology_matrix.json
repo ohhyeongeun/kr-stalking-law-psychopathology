@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified_date": "2026-12-30",
+  "mullen_typologies": [
+    {
+      "key": "rejected",
+      "name_ko": "거절형 (Rejected)",
+      "name_en": "Rejected",
+      "primary_target": "전 연인·배우자 등 친밀했던 관계",
+      "core_motivation": "관계 종결 수용 실패, 재결합 시도와 분노·복수의 양가감정",
+      "psychopathology_profile": "불안형 애착 활성화, 자기애적 상처, 반추, 통제 상실 불안, 우울·적개심",
+      "risk_highlight": "물리적 폭력 및 보복 에스컬레이션 위험 최상위군 (신당역 사건 등)",
+      "citation": "Mullen et al. (1999), PMID:10450267"
+    },
+    {
+      "key": "intimacy_seeking",
+      "name_ko": "친밀감 추구형 (Intimacy Seeking)",
+      "name_en": "Intimacy Seeking",
+      "primary_target": "방송인·연예인·전문직·낯선 타인",
+      "core_motivation": "만성적 고독 보상 및 이미 사랑·운명적 관계에 있다고 믿는 망상적 연결",
+      "psychopathology_profile": "색정망상(de Clérambault syndrome), DSM-5 망상장애(색정형), 조현병 스펙트럼, 극단적 준사회적 관계(PSR)",
+      "risk_highlight": "지속성(persistence) 및 장기 재발 위험 높음; 거부 신호를 '숨겨진 애정'으로 왜곡",
+      "citation": "Mullen et al. (1999), PMID:10450267; PMC5359441"
+    },
+    {
+      "key": "incompetent_suitor",
+      "name_ko": "무능한 구애자형 (Incompetent Suitor)",
+      "name_en": "Incompetent Suitor",
+      "primary_target": "지인·온라인 이용자·방송인·낯선 타인",
+      "core_motivation": "관계 형성 욕구는 있으나 사회적 단서 해석 및 경계 인식 능력 결여",
+      "psychopathology_profile": "사회기술 결손, 경직된 인지, 공감 저하, 자폐 스펙트럼/지적·인격적 취약성이 동반될 수 있음(일반화 금지)",
+      "risk_highlight": "단기간 내 다수 표적으로 전환되는 경향, 비교적 경고 개입에 반응 가능하나 경계 교육 필요",
+      "citation": "Mullen et al. (1999), PMID:10450267"
+    },
+    {
+      "key": "resentful",
+      "name_ko": "원한·분노형 (Resentful)",
+      "name_en": "Resentful",
+      "primary_target": "공적 인물·이웃·직장·방송인·플랫폼 관계자",
+      "core_motivation": "자신이 부당한 대우·기만·피해를 입었다는 믿음에 기초한 응징·공포 유발",
+      "psychopathology_profile": "편집적 사고, 피해망상적 인지왜곡, 취약한 자기애, 보복적 정당화('정당행위' 항변 빈번)",
+      "risk_highlight": "명예훼손·신상털기·반복 민원·소음 등 다채널 장기 괴롭힘 및 영리·여론 선동 결합 위험",
+      "citation": "Mullen et al. (1999), PMID:10450267"
+    },
+    {
+      "key": "predatory",
+      "name_ko": "포식형 (Predatory)",
+      "name_en": "Predatory",
+      "primary_target": "불특정 또는 특정된 취약 표적",
+      "core_motivation": "성적·가학적 지배 욕구 충족 및 범행 실행을 위한 사전 감시·통제",
+      "psychopathology_profile": "성도착 장애, 반사회성·가학적 특성, 높은 계획성과 은밀성",
+      "risk_highlight": "사전 경고 신호가 적고 중대 폭력·성범죄로 즉각 전이될 위험 극히 높음",
+      "citation": "Mullen et al. (1999), PMID:10450267"
+    }
+  ],
+  "mullen_typology_policy": {
+    "allowed_special_values": ["procedural_na"],
+    "description": "순수 절차적·헌법적 쟁점 판례(예: 항고 절차, 불이익변경금지, 시행일 소급금지 등)로서 가해자 유형을 법원 사실관계에서 특정하기 부적절한 경우에만 procedural_na를 허용한다."
+  },
+  "psychopathology_tags": {
+    "erotomania": {
+      "label_ko": "색정망상 (Erotomania)",
+      "description": "상대방(흔히 사회적 지위가 높거나 방송인·연예인)이 자신을 은밀히 사랑한다는 고정된 비현실적 신념(de Clérambault syndrome)."
+    },
+    "parasocial_escalation": {
+      "label_ko": "준사회적 관계의 병리화",
+      "description": "Horton & Wohl의 일방향 정서적 유대(PSR)가 실시간 채팅·유료 팬앱·후원과 결합하며 상호적·독점적 관계 착각으로 비약."
+    },
+    "delusional_disorder": {
+      "label_ko": "망상장애 (DSM-5)",
+      "description": "비현실적 신념이 반증에도 불구하고 강고하게 유지되며 Mullen et al.(1999) 표본(N=145) 중 30%(N=43)에서 확인."
+    },
+    "schizophrenia_psychosis": {
+      "label_ko": "조현병·정신병적 증상",
+      "description": "환각·관계사고·체계적 망상 등 현실검증력 저하가 동반된 임상 양상. 모든 스토커를 정신병 환자로 일반화해서는 안 되나 치료적 개입 판단에 필수."
+    },
+    "attachment_pathology": {
+      "label_ko": "애착 병리 (불안·집착형)",
+      "description": "유기 공포와 정서 조절 실패로 이별·거절을 실존적 위협으로 지각하고 과도한 추적 행동(Meloy의 강박적 추적)을 수행."
+    },
+    "narcissistic_injury": {
+      "label_ko": "자기애적 손상",
+      "description": "거절·무시·차단을 수치심과 자아 붕괴로 경험하고 통제 회복을 위해 분노·보복 스토킹으로 전환."
+    },
+    "vulnerable_narcissism": {
+      "label_ko": "취약한 자기애",
+      "description": "외부 인정에 과민하고 거절 민감성이 높아 유명인 숭배 및 PSR 몰입을 매개로 경계 침해 위험 상승(PMC13024097)."
+    },
+    "entitlement_transactional": {
+      "label_ko": "거래적 특권 의식",
+      "description": "별풍선·후원·유료 구독·선물 제공을 방송인에 대한 사적 접근권·애정 의무의 대가로 오인."
+    },
+    "retaliatory_grievance": {
+      "label_ko": "보복성 원한·피해의식",
+      "description": "부당 대우나 고소·분쟁을 빌미로 지속적 괴롭힘을 응징·정의 실현으로 합리화."
+    },
+    "online_disinhibition": {
+      "label_ko": "온라인 탈억제 효과",
+      "description": "Suler(2004)의 익명성·비동시성·비가시성 등이 현실의 공감·죄책감 제동을 약화시켜 독성 탈억제를 촉발."
+    },
+    "toxic_anonymity": {
+      "label_ko": "독성 익명성",
+      "description": "부계정·가상번호·해외 서버 뒤에 숨어 발각 및 책임 전가를 최소화하며 반복 가해 지속."
+    },
+    "bypass_escalation": {
+      "label_ko": "차단 우회 및 에스컬레이션",
+      "description": "차단·경찰 경고·긴급응급조치에도 수단(전화→SNS→1원 송금→주거 방문)을 변경하며 집착이 강화되는 양상."
+    },
+    "variable_ratio_reinforcement": {
+      "label_ko": "변동비율 간헐적 강화",
+      "description": "드물게 돌아오는 방송인 리액션·읽음 표시·경찰 반응 등이 도파민 보상 신호로 작용해 강박적 시도를 고착화."
+    },
+    "instrumental_profit_harassment": {
+      "label_ko": "수익화·도구적 괴롭힘",
+      "description": "정서적 애착보다 조회수·광고·후원금 등 금전적 보상을 목적으로 반복 비방·신상 공개를 지속."
+    },
+    "predatory_violence": {
+      "label_ko": "포식적·계획적 폭력",
+      "description": "사전 감시·신분 위장(택배기사 사칭 등)·흉기 휴대 등을 수반한 고위험 폭력·보복살인."
+    },
+    "secondary_victimization_doxxing": {
+      "label_ko": "신상 유포를 통한 2차 가해",
+      "description": "불특정 다수에게 개인정보를 노출해 군중 괴롭힘과 오프라인 노출 위험을 증폭."
+    },
+    "victim_ptsd_cptsd": {
+      "label_ko": "피해자 PTSD / C-PTSD",
+      "description": "만성·예측불가 위협 노출로 재경험, 회피, 부정적 인지, 정서조절 곤란 및 자기비난이 고착되는 복합 외상."
+    },
+    "victim_hypervigilance": {
+      "label_ko": "피해자 과각성 및 편도체 민감화",
+      "description": "알림음·발소리·유사 차량에도 투쟁-도피 반응이 지속 활성화되고 수면장애·공황 증상을 동반."
+    },
+    "procedural_only": {
+      "label_ko": "절차·헌법 법리 중심 판례",
+      "description": "사건의 정신병리보다 형사소송법·헌법상 절차 원칙이 핵심 쟁점인 판례."
+    },
+    "boundary_dispute_escalation": {
+      "label_ko": "생활 분쟁의 스토킹 전이",
+      "description": "층간소음·이웃 다툼 등 일상적 갈등이 합리적 권리행사 범위를 넘어 반복 괴롭힘으로 고착."
+    },
+    "social_engineering": {
+      "label_ko": "기만·사회공학 접근",
+      "description": "택배기사 사칭, 사내 전산망 권한 오용 등 정보 비대칭을 이용해 물리적 경계를 돌파."
+    },
+    "intrusive_surveillance": {
+      "label_ko": "은밀 감시·미행",
+      "description": "피해자가 인지하지 못한 상태의 반복 관찰·추적·디지털 발자국 수집."
+    },
+    "coercive_control": {
+      "label_ko": "강압적 통제",
+      "description": "반복 연락·감시·협박으로 피해자의 의사결정 자유와 일상 동선을 지배하려는 패턴."
+    },
+    "identity_violation": {
+      "label_ko": "디지털 정체성 침해",
+      "description": "이름·사진·계정 도용 및 사칭을 통해 사회적 평판과 대인 신뢰망을 파괴."
+    }
+  },
+  "psr_escalation_stages": [
+    {
+      "stage": 1,
+      "name": "정상적 오락-사회적 소비 (Entertainment-Social)",
+      "model_link": "McCutcheon Absorption-Addiction 1단계",
+      "description": "콘텐츠 감상, 커뮤니티 공유, 방송의 즐거움 자체에 초점을 둔 건강한 시청·팬 활동."
+    },
+    {
+      "stage": 2,
+      "name": "강렬한 개인적 몰입 (Intense-Personal)",
+      "model_link": "McCutcheon Absorption-Addiction 2단계",
+      "description": "방송인을 '특별한 정서적 동반자'로 인식하며 실시간 채팅·후원·DM을 통해 개별 호명을 갈구."
+    },
+    {
+      "stage": 3,
+      "name": "경계선-병리적 고착 (Borderline-Pathological)",
+      "model_link": "McCutcheon 3단계 × 취약한 자기애(PMC13024097)",
+      "description": "비현실적 독점 욕구, 거래적 특권 의식('후원했으니 반응해야 한다'), 질투 및 강박적 정보 탐색 발현."
+    },
+    {
+      "stage": 4,
+      "name": "탈억제 접촉 및 거부 왜곡 (Toxic Disinhibition)",
+      "model_link": "Suler(2004) × 변동비율 강화",
+      "description": "부계정·유료 팬앱·멘션(@)으로 반복 침범하며 차단·무응답을 '수줍음'이나 '숨겨진 신호' 또는 '배신'으로 왜곡."
+    },
+    {
+      "stage": 5,
+      "name": "오프라인 전이 및 위험 고조 (Physical Escalation)",
+      "model_link": "de Clérambault 색정망상 / 원한형 보복 전환",
+      "description": "디지털 단서로 주소·동선을 특정해 방문·잠복·택배·신상 유포·협박으로 이행. 법적·임상적 즉각 분리 필요."
+    }
+  ],
+  "suler_disinhibition_factors": [
+    { "factor": "해리적 익명성 (Dissociative Anonymity)", "mechanism": "부계정·가명·해외 서버를 통해 실제 자아와 가해 행위를 분리하고 책임을 회피." },
+    { "factor": "비가시성 (Invisibility)", "mechanism": "피해자의 공포 표정·눈물 등 즉각적 비언어 단서를 보지 못해 공감 브레이크가 작동하지 않음." },
+    { "factor": "비동시성 (Asynchronicity)", "mechanism": "즉각적 사회적 피드백이나 제재가 없어 공격적·집착적 메시지를 연속 투하." },
+    { "factor": "유아론적 내사 (Solipsistic Introjection)", "mechanism": "상대방을 실재하는 타인이 아닌 머릿속의 이상화된 페르소나로 투사(PSR 극대화와 직결)." },
+    { "factor": "해리적 상상 (Dissociative Imagination)", "mechanism": "온라인 세계를 현실 법칙과 형사책임이 미치지 않는 '게임·상상 공간'으로 오인." },
+    { "factor": "권위 최소화 (Minimization of Status & Authority)", "mechanism": "현실의 법·경찰·사회적 경계의 무게를 축소 지각하여 경고·잠정조치 무시로 이어짐." }
+  ],
+  "victim_trauma_mechanisms": [
+    {
+      "domain": "만성적 예측불가성 & PTSD/C-PTSD",
+      "evidence": "PMC10990443 (2023): 피해자 약 80%가 진단 역치 수준의 PTSD·우울·불안 보고; 미행 경험 시 PTSD OR=2.869, 불안 OR=2.274.",
+      "mechanism": "단발성 외상과 달리 '언제 어디서 다시 나타날지 모른다'는 지속적 노출이 회복기를 박탈하고 ICD-11 복합 PTSD(정서조절 곤란·부정적 자기개념·관계 단절)로 발전."
+    },
+    {
+      "domain": "사이버스토킹 특유 편재성 & 공포 지속",
+      "evidence": "PMID:33181026 (2021): 성인 대상 43편 중 42편에서 우울·불안·자살사고·공황발작 보고; PMC12557115 (2025).",
+      "mechanism": "스마트폰 알림·계좌이체 알림·SNS 멘션이 침실과 직장까지 침투하여 안전한 물리적 피난처가 소멸."
+    },
+    {
+      "domain": "신경생물학적 과각성 (HPA축·편도체)",
+      "evidence": "Pathé & Mullen (1997), PMID:9068768; 임상 PTSD 과각성 문헌",
+      "mechanism": "지속적 코르티솔 분비, 교감신경 과항진, 편도체 위협 탐지 민감화 및 전전두엽 조절 기능 약화로 수면장애·집중력 저하·공황·신체화 증상 유발."
+    },
+    {
+      "domain": "방송인 특유의 이중 구속 (Double Bind)",
+      "evidence": "AJPOR (2024) 한국 라이브 스트리밍 PSR 연구 및 판례 분석(KR-BC-01~06)",
+      "mechanism": "노출·소통·친밀감 연출이 생업 수익과 직결되어 차단·비공개·휴방 시 즉시 경제적 손실이 발생하며, 고소 시에도 '팬서비스'·'공인이니까 감수하라'는 2차 가해 압박에 노출."
+    },
+    {
+      "domain": "외상후인지 왜곡 & 2차 피해",
+      "evidence": "보건사회연구 35(2) (2015), 38(3) (2018)",
+      "mechanism": "세상에 대한 부정적 신념('아무도 안전을 보장하지 않는다')과 자기비난 귀인('내가 대응을 잘못했다')이 PTSD·우울·불안을 독립적으로 악화."
+    }
+  ],
+  "risk_assessment_frameworks": [
+    {
+      "acronym": "SAM",
+      "full_name": "Guidelines for Stalking Assessment and Management (Kropp, Hart, Lyon & Storey, 2011)",
+      "citation": "PMID:21374706",
+      "structure": "3대 평가 영역: (1) 스토킹의 본질(Nature of Stalking), (2) 가해자 위험요인(Perpetrator Risk Factors), (3) 피해자 취약성 요인(Victim Vulnerability Factors).",
+      "korean_legal_mapping": "경찰 긴급응급조치(제4조)·법원 잠정조치(제9조) 청구 시 재발 위험성 소명 및 피해자 안전계획(스마트워치, 주거 이전 지원) 체크리스트로 응용 가능."
+    },
+    {
+      "acronym": "SRP",
+      "full_name": "Stalking Risk Profile (Mullen et al., 2006; MacKenzie et al., 2009)",
+      "citation": "PMID:17185471",
+      "structure": "5대 입력 영역 × 4대 결과 위험도 분리 평가: (1) 물리적 폭력(Violence), (2) 지속성(Persistence), (3) 재발성(Recurrence), (4) 심리사회적 피해(Psychosocial Damage).",
+      "korean_legal_mapping": "유형별 맞춤 개입: 거절형→전자장치(제9조제1항제3호의2)·유치(제4호)·신속 분리, 친밀감 추구형→정신건강 평가·치료 연계(제19조 이수명령), 원한형→다채널 증거보전 및 정보통신망법·바목 병합 기소."
+    }
+  ]
+}

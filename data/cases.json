@@ -1,0 +1,955 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified_date": "2026-12-30",
+  "notes": "총 33건: 대법원·헌법재판소 17건(전원 공식 사건번호 확인), 방송인·스트리머·유튜버·연예인 8건(1건 공식 사건번호 확인, 7건 언론보도 확인·사건번호 비공개), 일반인 형사 5건(전원 공식 사건번호 확인), 민사 손해배상·위자료 3건(전원 공식 사건번호 확인). 일반인 당사자는 비실명 처리하며, 사건번호 비공개 사건은 임의 부여 없이 media_verified_docket_undisclosed로 표기한다.",
+  "cases": [
+    {
+      "id": "KR-SC-01",
+      "case_number": "2022도1662",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2022-04-14",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "형법 제250조",
+        "형법 제319조"
+      ],
+      "psychopathology_tags": [
+        "predatory_violence",
+        "social_engineering",
+        "bypass_escalation",
+        "narcissistic_injury",
+        "intrusive_surveillance"
+      ],
+      "mullen_typology": "predatory",
+      "disposition": "무기징역 확정 (상고기각)",
+      "facts_summary": "온라인 게임에서 접점이 생긴 피해자가 교제를 거부하자 연락을 지속하며 스토킹하던 중, 퀵서비스 기사로 위장하여 주거지에 침입해 피해자와 여동생·어머니 세 모녀를 계획적으로 살해함(이른바 '노원 세 모녀 살인사건', 김태현). 스토킹처벌법 시행 전 범행으로 살인·주거침입 등 적용.",
+      "key_holding": "스토킹에 이은 치밀한 계획 살인 및 일가족 살해의 중대성과 교화 가능성 부족을 고려하여 1·2심 무기징역을 그대로 확정함.",
+      "legal_significance": "온라인 접점에서 오프라인 극단 폭력으로 전이한 대표 사건으로, 스토킹처벌법 제정·시행 및 초기 강제수사·분리 필요성에 결정적 계기를 제공함.",
+      "source_urls": [
+        "https://www.scourt.go.kr/portal/news/NewsViewAction.work?seqnum=4472&gubun=2&searchOption=&searchWord=",
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=177911"
+      ]
+    },
+    {
+      "id": "KR-SC-02",
+      "case_number": "2022모1215",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2022-08-19",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "스토킹처벌법 제12조",
+        "형사소송법 제407조"
+      ],
+      "psychopathology_tags": [
+        "procedural_only"
+      ],
+      "mullen_typology": "procedural_na",
+      "disposition": "재항고 인용 (원심 결정 파기 취지)",
+      "facts_summary": "스토킹처벌법상 잠정조치 결정에 대한 항고가 제기되었으나 원심법원이 형사소송법 제407조를 들어 항고를 직접 기각한 사안.",
+      "key_holding": "스토킹처벌법상 잠정조치 항고에는 원심법원 기각 규정(형사소송법 제407조)이 준용되지 않으므로 원심법원은 의견서를 첨부하여 항고법원에 사건을 송부해야 함.",
+      "legal_significance": "잠정조치 불복 절차에서의 심급 보장과 신속한 항고법원 심리를 확립한 선례(2025모3144로 재확인).",
+      "source_urls": [
+        "https://domolaw.co.kr/legal-guide/18fbd140-4753-4b94-b50a-502d10a598d2",
+        "https://www.lawtalk.co.kr/posts/237053"
+      ]
+    },
+    {
+      "id": "KR-SC-03",
+      "case_number": "2022도12037",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2023-05-18",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "제2조제1호다목",
+        "스토킹처벌법 제2조제2호",
+        "스토킹처벌법 제18조제1항",
+        "정보통신망법 제74조제1항제3호"
+      ],
+      "psychopathology_tags": [
+        "attachment_pathology",
+        "bypass_escalation",
+        "coercive_control",
+        "victim_hypervigilance"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "파기환송 (유죄 취지)",
+      "facts_summary": "피해자에게 29회에 걸쳐 전화를 걸어 벨소리가 울리거나 부재중 전화 문구가 표시되게 하고 33회 문자메시지를 전송한 사안에서, 원심은 받지 않은 전화를 '도달'에서 제외하여 일부 무죄를 선고함.",
+      "key_holding": "전화를 걸어 상대방 휴대전화에 벨소리가 울리게 하거나 부재중 전화 문구 등이 표시되게 한 행위도 구 스토킹처벌법 제2조 제1호 다목의 '글·음향 도달'에 해당하며, 받지 않더라도 미필적 고의가 인정됨.",
+      "legal_significance": "2023. 7. 11. 스토킹처벌법 개정 시 다목에 '정보통신망 이용 프로그램·전화 기능에 의해 나타나게 하는 행위'를 명문화하는 직접적 판례 계기가 됨.",
+      "source_urls": [
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=9222&gubun=4&searchOption=&searchWord=",
+        "https://www.law.go.kr/precInfoP.do?precSeq=234933",
+        "https://www.scourt.go.kr/sjudge/1685088663514_171103.pdf"
+      ]
+    },
+    {
+      "id": "KR-SC-04",
+      "case_number": "2023도3549",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2023-05-18",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "형법 제1조제1항",
+        "스토킹처벌법 제2조제2호",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "retaliatory_grievance",
+        "procedural_only"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "파기환송",
+      "facts_summary": "과거 피해자 형부와의 폭행 시비에 항의한다며 2018년 12월부터 2021년 10월 30일경까지 주 1회 가량 피해자 운영 미용실을 찾아가 관찰·촬영한 사안에 대해 원심이 전체를 스토킹처벌법 위반으로 유죄 판단함.",
+      "key_holding": "스토킹범죄가 포괄일죄에 해당하더라도 형법 제1조 제1항 및 부칙상 시행일(2021. 10. 21.) 이전 행위는 소급 처벌할 수 없으며, 시행 이후 행위만으로 지속·반복성을 심리해야 함.",
+      "legal_significance": "죄형법정주의와 소급효 금지 원칙이 포괄일죄 구조의 스토킹범죄에도 엄격히 적용됨을 명시함.",
+      "source_urls": [
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238411",
+        "https://www.ulex.co.kr/%ED%8C%90%EB%A1%80/2023%EB%8F%843549"
+      ]
+    },
+    {
+      "id": "KR-SC-05",
+      "case_number": "2023도6411",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2023-09-27",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "스토킹처벌법 제2조제2호",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "coercive_control",
+        "victim_hypervigilance"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "상고기각 (유죄 확정)",
+      "facts_summary": "스토킹범죄 성립을 위해 피해자에게 현실적으로 불안감 또는 공포심이 발생해야 하는지 여부가 쟁점이 된 사안(공2023하, 1979).",
+      "key_holding": "스토킹범죄는 의사결정의 자유 및 생활형성의 자유·평온을 보호법익으로 하는 위험범이므로, 행위가 객관적·일반적으로 볼 때 불안감 또는 공포심을 일으키기에 충분하다면 현실적 불안감·공포심 발생 여부와 관계없이 성립함.",
+      "legal_significance": "이후 2023도10313·2025도36 등 대법원 스토킹 법리의 핵심 기둥인 '위험범·객관적 평가 원칙'을 확립함.",
+      "source_urls": [
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=9499&gubun=4&searchOption=&searchWord=",
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237585"
+      ]
+    },
+    {
+      "id": "KR-SC-06",
+      "case_number": "2023도10638",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2023-10-12",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "특가법 제5조의9",
+        "스토킹처벌법 제18조제1항",
+        "성폭력처벌법 제14조"
+      ],
+      "psychopathology_tags": [
+        "retaliatory_grievance",
+        "predatory_violence",
+        "narcissistic_injury",
+        "social_engineering",
+        "bypass_escalation",
+        "coercive_control"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "무기징역 확정 (상고기각)",
+      "facts_summary": "서울교통공사 입사 동기인 피해자를 불법촬영·협박하고 351회 연락하는 등 스토킹하여 형사재판을 받던 전주환이, 1심 선고 하루 전 사내 전산망에서 피해자 주소·근무정보를 무단 조회한 뒤 신당역 여자화장실에서 계획적으로 보복 살해함.",
+      "key_holding": "형사사법 체계를 무력화하는 계획적 보복살인의 중대성 및 교화 가능성에 대한 회의를 인정하여 항소심의 무기징역을 확정함.",
+      "legal_significance": "구법상 반의사불벌죄 폐지(2023. 7. 11. 법률 제19518호), 잠정조치 전자발찌 부착 도입, 구속영장·초기 격리 강화 논의 및 공공기관 개인정보 보호 책임 논의를 촉발함.",
+      "source_urls": [
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=192022",
+        "https://www.chosun.com/national/court_law/2025/07/10/XUCKMJGPV5DJTHTUUX6424PQGA/"
+      ]
+    },
+    {
+      "id": "KR-SC-07",
+      "case_number": "2023도10313",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2023-12-14",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "제2조제1호다목",
+        "스토킹처벌법 제2조제2호",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "boundary_dispute_escalation",
+        "retaliatory_grievance",
+        "victim_hypervigilance"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "징역 8월·집행유예 2년 확정 (상고기각)",
+      "facts_summary": "층간소음 갈등 중 수개월간 반복하여 고의로 도구 등을 이용해 벽·천장을 두드려 소음을 발생시킨 사안(공2024상, 254).",
+      "key_holding": "이웃 간 분쟁 과정에서 발생한 행위라도 사회통념상 합리적 범위를 넘어 상대방을 괴롭힐 의도로 반복했다면 '정당한 이유'가 없고, 객관적으로 불안감·공포심을 일으키기에 충분하여 스토킹범죄가 성립함.",
+      "legal_significance": "물리적 접촉이나 직접적 통신이 아닌 고의 반복 소음에도 '정당한 이유' 판단 기준을 명확히 제시하며 일상 분쟁의 스토킹 경계선을 획정함.",
+      "source_urls": [
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238929",
+        "https://portal.scourt.go.kr/pgp/main.on?w2xPath=PGP1011M04&jisCntntsSrno=3311987&c=900&srchwd=*&rnum=524&pgDvs=1",
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=9640&gubun=4&searchOption=&searchWord="
+      ]
+    },
+    {
+      "id": "KR-SC-08",
+      "case_number": "2023도11912",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2025-01-09",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "스토킹처벌법 제18조제2항",
+        "형법 제283조"
+      ],
+      "psychopathology_tags": [
+        "predatory_violence",
+        "coercive_control",
+        "bypass_escalation"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "징역 10월 확정 (상고기각)",
+      "facts_summary": "총 5회에 걸쳐 이어진 일련의 스토킹행위 중 1회 흉기를 휴대하고 피해자 주거지 앞에 찾아간 사안(특수협박·특수스토킹).",
+      "key_holding": "지속적·반복적으로 이어진 일련의 스토킹행위 중 한 번이라도 흉기 또는 위험한 물건을 휴대·이용한 행위가 포함되면, 그 전체가 포괄하여 하나의 특수스토킹범죄(제18조 제2항)를 구성함.",
+      "legal_significance": "구법상 반의사불벌죄 적용 여부 및 흉기 휴대 시 일련의 행위 전체의 가중처벌 구조를 명확히 정리한 대법원 판례.",
+      "source_urls": [
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=10259&gubun=4&searchOption=&searchWord=",
+        "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(2023%EB%8F%8411912)"
+      ]
+    },
+    {
+      "id": "KR-SC-09",
+      "case_number": "2025도3487",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2025-06-12",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "스토킹처벌법 제19조",
+        "형사소송법 제368조"
+      ],
+      "psychopathology_tags": [
+        "procedural_only"
+      ],
+      "mullen_typology": "procedural_na",
+      "disposition": "파기환송",
+      "facts_summary": "제1심에서 스토킹처벌법 위반으로 유죄 판결을 받은 뒤 피고인만이 항소한 항소심에서 동일한 주형에 보호관찰을 새로 부과한 사안.",
+      "key_holding": "피고인만이 항소한 항소심에서 동일한 형에 보호관찰 처분을 새로 부과하는 것은 실질적으로 불이익한 변경에 해당하여 형사소송법 제368조에 위반됨.",
+      "legal_significance": "스토킹 부수처분(보호관찰·수강명령 등)에서도 형사절차상 불이익변경금지 원칙이 엄격히 작동함을 확인함.",
+      "source_urls": [
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612097",
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=10482&gubun=4&searchOption=&searchWord="
+      ]
+    },
+    {
+      "id": "KR-SC-10",
+      "case_number": "2025도986",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2025-08-14",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "성폭력처벌법 제13조"
+      ],
+      "psychopathology_tags": [
+        "online_disinhibition",
+        "toxic_anonymity",
+        "identity_violation"
+      ],
+      "mullen_typology": "incompetent_suitor",
+      "disposition": "파기환송 (유죄 취지)",
+      "facts_summary": "SNS 공개 게시물에서 '멘션(@)' 기능을 활용해 피해자를 지목하며 성적 수치심을 유발하는 글 등을 게시한 사안에서 원심은 직접 전송이 아니라는 이유로 무죄를 선고함.",
+      "key_holding": "SNS 멘션 기능을 활용하여 게시함으로써 피해자가 객관적으로 이를 인식할 수 있는 상태에 놓인 이상 통신매체이용음란죄의 '도달'이 성립함.",
+      "legal_significance": "공개 SNS에서의 간접 태그·멘션 알림이 직접 DM과 동등한 '도달'로 평가됨을 확립하여 사이버스토킹(다목) 실무 해석에도 중대한 시사점을 줌.",
+      "source_urls": [
+        "https://law.go.kr/%ED%8C%90%EB%A1%80/(2025%EB%8F%84986)",
+        "https://portal.scourt.go.kr/pgp/main.on?w2xPath=PGP1011M04&jisCntntsSrno=2025000019272&c=900&srchwd=%ED%86%B5%EC%8B%A0%EB%A7%A4%EC%B2%B4&rnum=3&pgDvs=1"
+      ]
+    },
+    {
+      "id": "KR-CC-11",
+      "case_number": "2024헌바188",
+      "verification_level": "official_docket_verified",
+      "court": "헌법재판소",
+      "decision_date": "2025-09-25",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "스토킹처벌법 제9조제1항제1호",
+        "헌법 제27조"
+      ],
+      "psychopathology_tags": [
+        "procedural_only"
+      ],
+      "mullen_typology": "procedural_na",
+      "disposition": "합헌",
+      "facts_summary": "법원이 사전통지나 청문절차 없이 스토킹범죄 중단에 관한 서면 경고 잠정조치를 명할 수 있게 한 스토킹처벌법 제9조 제1항 제1호의 위헌 여부가 다퉈진 사건.",
+      "key_holding": "해당 조항은 범죄의 신속한 제지와 피해자 보호를 위해 '소명'에 기해 내려지는 잠정조치이며, 사후 고지·항고·재항고·취소변경 신청권이 보장되므로 무죄추정의 원칙 및 공정한 재판을 받을 권리를 침해하지 않음.",
+      "legal_significance": "피해자 선제 보호 중심의 잠정조치 제도가 헌법적 정당성을 충족함을 공식 확인함.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/237053",
+        "https://domolaw.co.kr/legal-guide/18fbd140-4753-4b94-b50a-502d10a598d2"
+      ]
+    },
+    {
+      "id": "KR-SC-12",
+      "case_number": "2025도36",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2025-10-30",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "제2조제1호가목",
+        "제2조제1호나목",
+        "스토킹처벌법 제2조제2호"
+      ],
+      "psychopathology_tags": [
+        "intrusive_surveillance",
+        "coercive_control"
+      ],
+      "mullen_typology": "predatory",
+      "disposition": "상고기각 (유죄 확정)",
+      "facts_summary": "약 10여 일 동안 6회에 걸쳐 피해자를 몰래 따라다니며 지켜봐 피해자가 행위 당시에는 이를 현실적으로 인식하지 못했던 사안(공2025하, 2285).",
+      "key_holding": "객관적·일반적으로 볼 때 상대방이 이를 인식할 경우 불안감 또는 공포심을 일으키기에 충분한 정도라면, 피해자가 실제로 그 행위를 인식했는지 여부와 무관하게 스토킹행위가 성립함.",
+      "legal_significance": "2023도6411을 한 단계 확장하여 '인지되지 않은 은밀 미행·감시'까지 스토킹범죄로 포섭함으로써 피해자의 현실적 무지를 악용한 회피 논리를 차단함.",
+      "source_urls": [
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=10716&gubun=4&searchOption=&searchWord=",
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612989",
+        "https://file.scourt.go.kr/dcboard/1780964742679_092542.pdf"
+      ]
+    },
+    {
+      "id": "KR-SC-13",
+      "case_number": "2025모3144",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2025-12-11",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "스토킹처벌법 제12조",
+        "형사소송법 제407조"
+      ],
+      "psychopathology_tags": [
+        "procedural_only"
+      ],
+      "mullen_typology": "procedural_na",
+      "disposition": "재항고 인용 (원심 결정 파기 취지)",
+      "facts_summary": "스토킹처벌법상 잠정조치 연장결정에 대한 항고에 관해 원심법원이 기간 도과 등을 이유로 직접 기각한 사안.",
+      "key_holding": "잠정조치 연장결정 항고에도 형사소송법 제407조 원심법원 기각 규정은 준용되지 않으므로 원심법원은 3일 내 의견서를 붙여 항고법원으로 기록을 송부해야 함.",
+      "legal_significance": "2022모1215 법리를 잠정조치 '연장결정' 국면까지 일관되게 재확인함.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/237053",
+        "https://domolaw.co.kr/legal-guide/18fbd140-4753-4b94-b50a-502d10a598d2"
+      ]
+    },
+    {
+      "id": "KR-SC-14",
+      "case_number": "2025도19827",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2026-01-29",
+      "category": "supreme_constitutional",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "정보통신망법 제70조",
+        "형법 제311조"
+      ],
+      "psychopathology_tags": [
+        "instrumental_profit_harassment",
+        "online_disinhibition",
+        "toxic_anonymity",
+        "secondary_victimization_doxxing"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "징역 2년·집행유예 3년 확정 (상고기각)",
+      "facts_summary": "유튜브 채널 '탈덕수용소' 운영자가 아이브 장원영 등 연예인을 상대로 근거 없는 허위 비방 영상을 지속 제작·유포하여 수익을 올린 사안(관련 민사 1심: 장원영 개인 1억 원 및 소속사 5,000만 원 손해배상 판결 병행).",
+      "key_holding": "유튜브 등 정보통신망을 통한 반복적 허위사실 명예훼손·모욕 행위에 대해 징역 2년에 집행유예 3년을 선고한 원심 판단을 확정함.",
+      "legal_significance": "사이버렉카형·수익화 반복 공격이 전통적 명예훼손·민사 손해배상 체계로 처벌된 대표 선례로, 영리 목적 온라인 괴롭힘을 스토킹처벌법으로 규율할 수 있는지 입법·해석론적 경계 쟁점을 부각함.",
+      "source_urls": [
+        "https://www.scourt.go.kr/portal/news/NewsViewAction.work?pageIndex=1&searchWord=&searchOption=&seqnum=6011&gubun=2",
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=215462",
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=195076",
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=208536"
+      ]
+    },
+    {
+      "id": "KR-SC-15",
+      "case_number": "2025도12709",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2026-03-12",
+      "category": "supreme_constitutional",
+      "victim_group": "general_precedent",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "성폭력처벌법 제13조",
+        "제2조제1호다목"
+      ],
+      "psychopathology_tags": [
+        "bypass_escalation",
+        "online_disinhibition",
+        "variable_ratio_reinforcement"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "유죄 취지 확정·판시",
+      "facts_summary": "피고인이 피해자의 은행계좌로 1원을 송금하면서 송금메모란에 성적 수치심이나 혐오감을 일으키는 문구를 기재해 도달하게 한 사안.",
+      "key_holding": "은행 계좌 소액 송금의 송금메모 기능을 통해 문구를 표시·전송한 행위도 성폭력처벌법 제13조의 통신매체를 이용한 '도달' 구성요건을 충족함.",
+      "legal_significance": "전화·메신저 차단 이후 금융망 알림을 우회 채널로 악용하는 '1원 송금 스토킹·통매음'에 대한 대법원 차원의 도달 법리를 확립함.",
+      "source_urls": [
+        "https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&pageIndex=12&seqnum=10980",
+        "https://www.lawtalk.co.kr/posts/237000"
+      ]
+    },
+    {
+      "id": "KR-SC-16",
+      "case_number": "2024도12341, 2024보도89",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2026-04-16",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "형법 제283조",
+        "스토킹처벌법 제18조제2항"
+      ],
+      "psychopathology_tags": [
+        "predatory_violence",
+        "coercive_control"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "일부 파기환송 (특수협박 '휴대' 부정)",
+      "facts_summary": "피해자 주거 현관문 앞에 과도와 라이터를 놓고 떠난 행위가 특수협박 등에서의 '위험한 물건 휴대'에 해당하는지가 쟁점된 사안(특수주거침입·스토킹·보호관찰명령 병합).",
+      "key_holding": "'휴대'는 범행 현장에서 위험한 물건을 사실상 지배하면서 언제든 사용할 수 있는 상태를 의미하므로, 문 앞에 물건을 두고 떠난 행위만으로는 '휴대'에 해당하지 않음.",
+      "legal_significance": "특수스토킹(제18조 제2항)의 '휴대' 요건을 죄형법정주의에 따라 엄격 해석한 최신 기준(2023도11912와 병행 검토 필수).",
+      "source_urls": [
+        "https://www.scourt.go.kr/portal/news/NewsViewAction.work?pageIndex=12&searchWord=&searchOption=&seqnum=11123&gubun=4&type=5",
+        "https://www.lawtalk.co.kr/posts/233605"
+      ]
+    },
+    {
+      "id": "KR-SC-17",
+      "case_number": "2026도2108",
+      "verification_level": "official_docket_verified",
+      "court": "대법원",
+      "decision_date": "2026-04-16",
+      "category": "supreme_constitutional",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "제2조제1호가목",
+        "스토킹처벌법 제2조제2호",
+        "스토킹방지법 위반방조"
+      ],
+      "psychopathology_tags": [
+        "intrusive_surveillance",
+        "boundary_dispute_escalation"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "파기환송 (스토킹범죄 불성립 취지)",
+      "facts_summary": "피고인 1이 우연히 피해자 운전 차량을 발견해 약 3km(약 10분) 따라간 행위와 약 2개월 반 뒤 약 6분간 발생한 2차 행위가 문제된 사안(원심: 창원지법 2025노2282).",
+      "key_holding": "'지속적'은 단일 행위가 상당 기간 계속되는 경우, '반복적'은 2회 이상 행위 사이에 시간적 근접성과 장소적 연관성, 범의의 단일성·계속성이 인정되는 경우를 뜻하며, 두 달 반 이상 간격의 짧은 단발성 2회 행위는 스토킹범죄 불성립.",
+      "legal_significance": "2회 이상이면 무조건 스토킹범죄라는 하급심 과잉 적용을 제어하고 '지속적·반복적'의 시간적·내적 연관성 기준을 명확히 제시한 판례.",
+      "source_urls": [
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619491",
+        "https://www.scourt.go.kr/portal/news/NewsViewAction.work?seqnum=11053&gubun=4",
+        "https://www.scourt.go.kr/sjudge/1776736915815_110155.pdf"
+      ]
+    },
+    {
+      "id": "KR-BC-01",
+      "case_number": "2024고단4265 (병합 5580)",
+      "verification_level": "official_docket_verified",
+      "court": "서울중앙지방법원 (형사23단독)",
+      "decision_date": "2025-01-21",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "제2조제1호바목",
+        "개인정보 보호법 제2조제1호",
+        "형법 제311조"
+      ],
+      "psychopathology_tags": [
+        "instrumental_profit_harassment",
+        "secondary_victimization_doxxing",
+        "online_disinhibition",
+        "retaliatory_grievance"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "스토킹 징역 6월·집행유예 2년, 모욕 벌금 500만 원",
+      "facts_summary": "유튜브 방송에서 피해자의 사진과 함께 본명·아이디·나이·거주지 등 신상정보를 반복적으로 게시·방송하고 공연히 모욕한 사안.",
+      "key_holding": "2023년 신설된 스토킹처벌법 제2조 제1호 바목(개인정보 온라인 게시·배포) 위반을 인정하며, '구독자 보호를 위한 정당행위'라는 피고인 항변을 배척하고 금전적 동기와 피해 미회복을 지적함.",
+      "legal_significance": "유튜브 플랫폼을 통한 반복적 신상털기·좌표찍기에 개정 바목을 직접 적용해 징역형 집행유예를 선고한 대표 하급심 판결.",
+      "source_urls": [
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=205681",
+        "https://lfind.kr/cases/%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%A7%80%EB%B0%A9%EB%B2%95%EC%9B%90/2024%EA%B3%A0%EB%8B%A84265",
+        "https://www.lawtalk.co.kr/posts/236521"
+      ]
+    },
+    {
+      "id": "KR-BC-02",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "서울중앙지방법원 (형사13단독 / 형사항소1-2부)",
+      "decision_date": "2024-09",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "제2조제1호가목",
+        "제2조제1호나목",
+        "제2조제1호다목",
+        "제2조제1호라목",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "erotomania",
+        "parasocial_escalation",
+        "entitlement_transactional",
+        "bypass_escalation",
+        "variable_ratio_reinforcement"
+      ],
+      "mullen_typology": "intimacy_seeking",
+      "disposition": "1심 징역 1년·집유 2년·벌금 10만 원·보호관찰·사회봉사 120시간·수강 40시간 → 2심 징역 1년·집유 2년 유지(보호관찰·사회봉사 일부 감경)",
+      "facts_summary": "가수·배우 정은지에게 '저를 집사로, 반려자로 받아달라'는 메시지와 음식물을 보내고 유료 팬 플랫폼 '버블'·인스타그램 DM으로 544회 연락, 오토바이 추격, 아파트 잠복을 지속하며 경찰 경고 후 버블이 차단되자 DM으로 우회 연락함(1심 선고 2024-01-18, 2심 보도 2024-09-06).",
+      "key_holding": "대중과 소통하기 위해 SNS나 유료 팬 소통 앱(버블)에 가입했다는 사실만으로 어떠한 형태의 접근·연락까지 동의하거나 허락했다고 볼 수 없으며, 팬의 응원·애정 표시 범위를 현저히 일탈함.",
+      "legal_significance": "유료 팬 플랫폼 기반 준사회적 관계(PSR)의 병리적 에스컬레이션에 대해 '공인의 소통 창구 개방 ≠ 무제한 접근 동의' 법리를 선언한 상징적 판결.",
+      "source_urls": [
+        "https://www.ytn.co.kr/_ln/0103_202401181141313789",
+        "https://www.chosun.com/national/court_law/2024/09/06/D74XHEPW5ZBRTKGKXSA7WX3ZH4/",
+        "https://www.news1.kr/society/court-prosecution/5534527"
+      ]
+    },
+    {
+      "id": "KR-BC-03",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "서울서부지방법원 (형사9단독)",
+      "decision_date": "2024-01-10",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "offline",
+      "statutory_clauses": [
+        "제2조제1호가목",
+        "제2조제1호나목",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "schizophrenia_psychosis",
+        "delusional_disorder",
+        "parasocial_escalation",
+        "bypass_escalation"
+      ],
+      "mullen_typology": "intimacy_seeking",
+      "disposition": "징역 6월 실형",
+      "facts_summary": "가수·배우 비(정지훈)·김태희 부부의 주거지를 수차례 찾아가 초인종을 누르는 등 반복 스토킹한 40대 여성 사안.",
+      "key_holding": "피고인이 조현병을 앓고 있어 재범 우려가 상당하고 주거의 평온을 반복적으로 침해한 점을 고려하여 실형을 선고함.",
+      "legal_significance": "중증 정신병리·망상 동반 스토킹에서 형벌 격리와 동시에 정신건강 치료·사후관리 연계 체계(SRP 기반 개입)의 필요성을 환기한 실형 사례.",
+      "source_urls": [
+        "https://www.yonhapnewstv.co.kr/news/MYH20240110015300641",
+        "https://www.chosun.com/entertainments/enter_general/2024/01/10/7CXCUO5CYTW2AB7D2FWJZYVVHA/",
+        "https://www.munhwa.com/article/11406427"
+      ]
+    },
+    {
+      "id": "KR-BC-04",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "제1심 법원 (언론보도 확인)",
+      "decision_date": "2022-04",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "제2조제1호가목",
+        "제2조제1호나목",
+        "제2조제1호다목",
+        "제2조제1호라목",
+        "스토킹처벌법 제18조제1항",
+        "스토킹처벌법 제19조"
+      ],
+      "psychopathology_tags": [
+        "parasocial_escalation",
+        "intrusive_surveillance",
+        "bypass_escalation",
+        "victim_hypervigilance"
+      ],
+      "mullen_typology": "intimacy_seeking",
+      "disposition": "징역 8월·집행유예 2년, 벌금 10만 원, 치료프로그램 이수 40시간",
+      "facts_summary": "인터넷 방송인(BJ·유튜버) 릴카에게 2019년부터 약 3년간 행사장 익명 꽃배달, 미행을 통한 주거 특정, 주거지 1층 진입 및 보안요원 마찰, 심야 초인종·4시간 문 앞 대기, 인터넷 쪽지 전송을 지속함(2022-05-15 공개 보도).",
+      "key_holding": "장기간 온·오프라인 복합 스토킹에 대해 스토킹처벌법 위반 유죄 및 치료프로그램 이수명령을 선고함.",
+      "legal_significance": "국내 1인 방송인·스트리머 대상 장기 스토킹이 스토킹처벌법으로 처벌된 대표 초기 사례로, 디지털 노출→미행→주거 침입 전이 경로와 증거보전의 중요성을 입증함.",
+      "source_urls": [
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1006750556",
+        "https://www.joongang.co.kr/article/25071584"
+      ]
+    },
+    {
+      "id": "KR-BC-05",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "제1심 법원 (연합뉴스TV 보도)",
+      "decision_date": "2023-01-18",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "스토킹처벌법 제18조제1항",
+        "스토킹처벌법 제19조",
+        "형법 제334조"
+      ],
+      "psychopathology_tags": [
+        "entitlement_transactional",
+        "retaliatory_grievance",
+        "predatory_violence",
+        "narcissistic_injury"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "징역 3년 6월 실형, 치료프로그램 이수 40시간",
+      "facts_summary": "20대 가해자가 인터넷 방송인(BJ)에게 '별풍선을 돌려달라'고 요구하며 스토킹 및 특수강도 범행을 저지른 사안.",
+      "key_holding": "후원 금전 반환 요구를 명분으로 한 스토킹과 중대 강력범죄(특수강도) 결합에 대해 징역 3년 6월의 실형 및 치료이수명령을 선고함.",
+      "legal_significance": "라이브 스트리밍의 '후원 경제 구조'가 거래적 특권 의식(entitlement) 및 원한형 보복 폭력으로 비화하는 병리적 메커니즘을 보여주는 판례.",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=E3DKTP1Db8E"
+      ]
+    },
+    {
+      "id": "KR-BC-06",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "서울중앙지방법원 (형사18단독)",
+      "decision_date": "2025-01-08",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "형법 제319조",
+        "정보통신망법 제70조"
+      ],
+      "psychopathology_tags": [
+        "parasocial_escalation",
+        "intrusive_surveillance",
+        "online_disinhibition"
+      ],
+      "mullen_typology": "intimacy_seeking",
+      "disposition": "징역 1년 6월·집행유예",
+      "facts_summary": "20대 여성 인터넷 방송인(BJ)의 주거지에 무단 침입하고 정보통신망법상 명예훼손 등 범행을 저지른 사안(뉴스1 보도).",
+      "key_holding": "여성 방송인의 사적 주거 공간 침해와 온라인 명예훼손의 결합 범행에 대해 징역 1년 6월의 집행유예를 선고함.",
+      "legal_significance": "방송인의 '온라인 페르소나 노출'이 오프라인 주거침입·사이버 명예훼손으로 결합되는 피해 위험성이 2025년에도 지속되고 있음을 보여줌.",
+      "source_urls": [
+        "https://www.news1.kr/society/court-prosecution/5655086"
+      ]
+    },
+    {
+      "id": "KR-BC-07",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "서울중앙지방법원",
+      "decision_date": "2012-09-27",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "형법 제283조",
+        "정보통신망법 제70조"
+      ],
+      "psychopathology_tags": [
+        "parasocial_escalation",
+        "erotomania",
+        "secondary_victimization_doxxing",
+        "narcissistic_injury",
+        "retaliatory_grievance"
+      ],
+      "mullen_typology": "intimacy_seeking",
+      "disposition": "징역 1년 6월 실형 (이후 법정모독 추가)",
+      "facts_summary": "스토킹처벌법 제정 이전, 아프리카TV 방송인 김이브에 대해 공개구혼 1인 시위·개인정보 유출로 관심을 끌지 못하자 살해 협박·허위사실 유포·개인정보 유출을 지속한 사안(진워렌버핏).",
+      "key_holding": "지속적 협박·명예훼손·개인정보 유출에 대해 실형 징역 1년 6월을 선고함(재판 중 판사 모독으로 추가 형량).",
+      "legal_significance": "한국 1세대 인터넷 방송인 대상 스토킹의 역사적 비교군으로, 구애 거부 이후 '친밀감 추구형→원한·협박형' 전환 양상과 입법 공백기 처벌 한계를 보여줌.",
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%B4%EB%B8%8C%EB%8B%98"
+      ]
+    },
+    {
+      "id": "KR-BC-08",
+      "case_number": "비공개(언론보도 확인)",
+      "verification_level": "media_verified_docket_undisclosed",
+      "court": "서울중앙지방법원 (형사19단독)",
+      "decision_date": "2016-04-05",
+      "category": "broadcaster_celebrity",
+      "victim_group": "broadcaster_celebrity",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "정보통신망법 제44조의7제1항제3호",
+        "정보통신망법 제74조제1항제3호"
+      ],
+      "psychopathology_tags": [
+        "erotomania",
+        "delusional_disorder",
+        "bypass_escalation",
+        "online_disinhibition"
+      ],
+      "mullen_typology": "intimacy_seeking",
+      "disposition": "징역 6월 실형",
+      "facts_summary": "스토킹처벌법 제정 이전, 배우 양금석에게 문자메시지 등을 반복 전송한 혐의로 집행유예 판결을 받았음에도 집행유예 기간 중 동일 범행을 반복한 사안.",
+      "key_holding": "동종 범행 집행유예 기간 중 반복적 메시지 전송을 지속해 재범 위험성이 높다며 실형 징역 6월을 선고함.",
+      "legal_significance": "입법 전 정보통신망법(불안감 조성)만으로는 최고형이 낮고 선제적 잠정조치가 부재해 집행유예 중 재범을 억제하기 어려웠던 한계를 실증하는 비교군 사례.",
+      "source_urls": [
+        "https://www.etnews.com/20160405000153"
+      ]
+    },
+    {
+      "id": "KR-OC-01",
+      "case_number": "2022고단3782",
+      "verification_level": "official_docket_verified",
+      "court": "서울중앙지방법원 (제3형사단독)",
+      "decision_date": "2023-03-28",
+      "category": "ordinary_citizen_criminal",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "제2조제1호다목",
+        "제2조제1호라목",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "toxic_anonymity",
+        "intrusive_surveillance",
+        "coercive_control"
+      ],
+      "mullen_typology": "incompetent_suitor",
+      "disposition": "유죄 (항소)",
+      "facts_summary": "피해자 운영 스포츠시설 회원이 신원을 숨긴 새 번호로 새벽 생일 축하 문자를 보내고 며칠 뒤 발신자란을 비운 채 여성 속옷 세트를 택배로 배송한 사안.",
+      "key_holding": "익명 번호·송장 공란 사용과 반품 경고 문자가 도달하지 않는 '없는 번호' 활용 사실이 고의와 반복성, 객관적 불안감 유발을 뒷받침함(라목·다목 인정).",
+      "legal_significance": "표면상 '생일 선물·호의'처럼 보이더라도 신원 은폐와 원치 않는 배송은 '위치를 알고 있다'는 위압 신호로 스토킹에 해당함을 판시함.",
+      "source_urls": [
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239399",
+        "https://seoul.scourt.go.kr/dcboard/new/DcNewsViewAction.work?seqnum=24856&gubun=44&scode_kname=&pageIndex=2&searchWord=%C7%FC%BB%E7&cbub_code=000210"
+      ]
+    },
+    {
+      "id": "KR-OC-02",
+      "case_number": "2024고단1145",
+      "verification_level": "official_docket_verified",
+      "court": "서울남부지방법원",
+      "decision_date": "2024-06-19",
+      "category": "ordinary_citizen_criminal",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "제2조제1호다목",
+        "스토킹처벌법 제4조",
+        "스토킹처벌법 제18조제1항",
+        "스토킹처벌법 제20조"
+      ],
+      "psychopathology_tags": [
+        "attachment_pathology",
+        "bypass_escalation",
+        "variable_ratio_reinforcement",
+        "coercive_control"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "징역 1년 2월·집행유예",
+      "facts_summary": "피해자에게 731회 접촉하고 경찰의 긴급응급조치 결정 이후에도 추가로 138회 문자메시지를 전송한 사안.",
+      "key_holding": "긴급응급조치 위반과 대규모 반복 접촉에 대해 징역형 집행유예를 선고함.",
+      "legal_significance": "사과·해명 명목이라도 긴급응급조치 이후의 통신 접촉은 별도 위반죄(제20조 제3항) 및 양형 가중 사유가 됨을 보여주는 대표 사례.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/236521"
+      ]
+    },
+    {
+      "id": "KR-OC-03",
+      "case_number": "2024고단281",
+      "verification_level": "official_docket_verified",
+      "court": "서울서부지방법원",
+      "decision_date": "2024-08-22",
+      "category": "ordinary_citizen_criminal",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "제2조제1호다목",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "attachment_pathology",
+        "bypass_escalation",
+        "online_disinhibition"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "벌금형",
+      "facts_summary": "이별 후 차단당하자 인스타그램·카카오톡으로 95회 연락하고 피해자의 어머니(가족)에게까지 답장을 재촉하는 메시지를 전송한 사안.",
+      "key_holding": "스토킹처벌법의 보호 대상('상대방등')에는 동거인·가족이 포함되며, 차단 이후 플랫폼 전환 및 가족 경유 연락은 의사에 반한 반복적 스토킹행위에 해당함.",
+      "legal_significance": "피해자 본인뿐 아니라 가족을 압박 수단으로 삼는 우회 스토킹에 대한 법적 보호 범위를 재확인함.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/236521"
+      ]
+    },
+    {
+      "id": "KR-OC-04",
+      "case_number": "2024고단2168",
+      "verification_level": "official_docket_verified",
+      "court": "서울동부지방법원",
+      "decision_date": "2024-12-12",
+      "category": "ordinary_citizen_criminal",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "제2조제1호사목",
+        "제2조제1호다목",
+        "스토킹처벌법 제18조제1항",
+        "스토킹처벌법 제19조"
+      ],
+      "psychopathology_tags": [
+        "identity_violation",
+        "online_disinhibition",
+        "toxic_anonymity",
+        "retaliatory_grievance"
+      ],
+      "mullen_typology": "resentful",
+      "disposition": "벌금 600만 원, 치료프로그램 이수 40시간",
+      "facts_summary": "피해자의 이름과 사진으로 인스타그램 사칭 계정을 만들어 57회 게시하고 64회 메시지를 보낸 사안.",
+      "key_holding": "2023. 7. 11. 신설된 스토킹처벌법 제2조 제1호 사목(상대방등의 이름·사진 등을 이용한 가장·사칭) 및 다목을 적용해 유죄 및 치료이수명령을 선고함.",
+      "legal_significance": "신설 '사목(사칭)' 조항이 실제 하급심 유죄 판결로 작동한 대표 사이버스토킹 판례.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/236521"
+      ]
+    },
+    {
+      "id": "KR-OC-05",
+      "case_number": "2024노1829",
+      "verification_level": "official_docket_verified",
+      "court": "서울남부지방법원",
+      "decision_date": "2025-06-12",
+      "category": "ordinary_citizen_criminal",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "cyber",
+      "statutory_clauses": [
+        "제2조제1호다목",
+        "스토킹처벌법 제18조제1항"
+      ],
+      "psychopathology_tags": [
+        "toxic_anonymity",
+        "online_disinhibition",
+        "bypass_escalation"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "유죄 (항소심)",
+      "facts_summary": "익명 인스타그램 계정을 통해 반복 DM을 보낸 사안에서, 피해자가 발신자를 특정하지 못해 명시적 거부 의사를 전달할 수 없었음이 쟁점됨.",
+      "key_holding": "피해자가 발신자를 몰라 직접 거부 의사를 밝히지 못했더라도, 발신자 입장에서 객관적으로 거절당할 사정을 알 수 있었다면 '상대방의 의사에 반하여' 요건이 충족됨.",
+      "legal_significance": "익명 부계정을 악용하여 '거절한 적 없다'는 항변으로 책임을 회피하려는 사이버스토킹 전략을 원천 봉쇄한 판결.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/236521"
+      ]
+    },
+    {
+      "id": "KR-CV-01",
+      "case_number": "2024가소1207515",
+      "verification_level": "official_docket_verified",
+      "court": "서울중앙지방법원",
+      "decision_date": "2024-08-22",
+      "category": "civil_damages",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "민법 제750조",
+        "민법 제751조"
+      ],
+      "psychopathology_tags": [
+        "victim_ptsd_cptsd",
+        "coercive_control"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "위자료 200만 원 인용 (청구 2,800만 원)",
+      "facts_summary": "스토킹 불법행위로 인한 정신적 고통을 이유로 피해자가 2,800만 원의 손해배상을 청구한 민사 소액 사건.",
+      "key_holding": "불법행위 책임을 인정하되 기간·횟수·수법·증거 입증 정도 등을 종합하여 위자료 200만 원을 인용함.",
+      "legal_significance": "스토킹 위자료 판결의 하단 실무 수준을 보여주며, 정신과 진단서·이사비용·생활변화 기록 등 손해 입증 자료의 중요성을 시사함.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/237310"
+      ]
+    },
+    {
+      "id": "KR-CV-02",
+      "case_number": "2024가단106652",
+      "verification_level": "official_docket_verified",
+      "court": "서울북부지방법원",
+      "decision_date": "2025-01-17",
+      "category": "civil_damages",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "민법 제750조",
+        "민법 제751조",
+        "민법 제766조"
+      ],
+      "psychopathology_tags": [
+        "coercive_control",
+        "bypass_escalation",
+        "victim_ptsd_cptsd",
+        "victim_hypervigilance"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "위자료 2,500만 원 및 치료비·일실수입 포함 3,000만 원 초과 인용",
+      "facts_summary": "성관계 영상 유포 협박, 폭행·주거침입 시도 및 2,408회에 걸친 메시지 전송(형사 사건 징역 3년 선고)으로 피해를 입은 원고가 제기한 민사 손해배상 청구.",
+      "key_holding": "극심한 반복 접촉과 촬영물 협박·폭력이 결합된 정신적 고통을 중대하게 인정하여 위자료 2,500만 원(공탁금 1,000만 원 참작)과 치료비·일실수입 등 총 3,000만 원 초과 배상을 명함.",
+      "legal_significance": "한국 스토킹 민사 판례에서 고액 위자료가 인정된 핵심 지표로, 형사 유죄 판결·치료 기록·일실수입 입증이 배상액 산정에 결정적임을 확인함.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/237310"
+      ]
+    },
+    {
+      "id": "KR-CV-03",
+      "case_number": "2025나21694",
+      "verification_level": "official_docket_verified",
+      "court": "서울동부지방법원",
+      "decision_date": "2026-04-21",
+      "category": "civil_damages",
+      "victim_group": "ordinary_citizen",
+      "channel_type": "hybrid",
+      "statutory_clauses": [
+        "민법 제750조",
+        "민법 제751조"
+      ],
+      "psychopathology_tags": [
+        "victim_ptsd_cptsd",
+        "intrusive_surveillance"
+      ],
+      "mullen_typology": "rejected",
+      "disposition": "위자료 800만 원 인용",
+      "facts_summary": "스토킹 및 주거침입 혐의로 벌금 500만 원의 약식명령이 내려진 가해자에 대해 피해자가 민사상 정신적 손해배상을 청구한 항소심 사건.",
+      "key_holding": "형사 절차가 벌금형 약식명령으로 종료되었더라도 주거침입을 동반한 스토킹으로 인한 정신적 고통이 명백하다며 위자료 800만 원을 인정함.",
+      "legal_significance": "형사 처벌의 경중(벌금형)을 넘어 민사상 독립된 손해배상액이 인정될 수 있음을 보여주는 최신 항소심 판례.",
+      "source_urls": [
+        "https://www.lawtalk.co.kr/posts/237310"
+      ]
+    }
+  ]
+}
